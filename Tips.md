@@ -7,5 +7,5 @@ http://stackoverflow.com/questions/18746569/force-div-element-to-stay-in-same-pl
 
 use
 ``` 
-position: fixed;
+position: fixed; top: 50%; left: 50%
 ```
